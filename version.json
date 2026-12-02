@@ -1,6 +1,6 @@
 {
- "build": 54,
- "date": "2026-11-28",
+ "build": 55,
+ "date": "2026-12-02",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Bean scan: after the photo you go straight to the check page (no word step any more), everything can still be changed there. Tested on bags from 64 specialty roasters worldwide: names, notes, varieties, processes and altitude are found much more reliably, notes in Swedish, Danish, Dutch, French, Italian and Spanish are understood, and many new notes, varieties and processes are sorted into the right groups."
+ "notes": "Corrections: a worse score no longer undoes the last change when the water, paper or grinder changed, or when the cup still asks for the same direction (still bitter and slow after «coarser» means go on, not back). The brew file says why. A waiting proposal of this kind is made again at start."
 }
