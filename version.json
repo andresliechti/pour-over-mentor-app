@@ -1,6 +1,6 @@
 {
- "build": 56,
- "date": "2026-12-02",
+ "build": 57,
+ "date": "2026-12-03",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Grind corrections now follow how far the time was off: 1 to 5 steps from what the app learned about your grinder (seconds per step), instead of always 0.4. The correction says the math (e.g. «12 s too slow; about 5 s per step: 3 steps coarser»). Bitter or sour with the time on target moves one step; with the time off the same way, the larger of both."
+ "notes": "Fix: after a messy pour, a «bitter» or «sour» grind step no longer grows with the clock (fixed 0.4 as before), because the time says little then."
 }
