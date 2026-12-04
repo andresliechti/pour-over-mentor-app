@@ -1,6 +1,6 @@
 {
- "build": 57,
- "date": "2026-12-03",
+ "build": 58,
+ "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Fix: after a messy pour, a «bitter» or «sour» grind step no longer grows with the clock (fixed 0.4 as before), because the time says little then."
+ "notes": "«Your change» on the Brew tab (under Setup): set temperature, ratio, bloom, pours and pouring yourself; one state with the corrections, one list of steps, Undo. «I want the next cup» in the corrections of your newest cup: Brighter, Sweeter, More body, Cleaner, Stronger, Lighter, with 2–3 changes to pick from. Mentor mode can be unlocked in the settings without the rank."
 }
