@@ -1,6 +1,6 @@
 {
- "build": 58,
+ "build": 60,
  "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "«Your change» on the Brew tab (under Setup): set temperature, ratio, bloom, pours and pouring yourself; one state with the corrections, one list of steps, Undo. «I want the next cup» in the corrections of your newest cup: Brighter, Sweeter, More body, Cleaner, Stronger, Lighter, with 2–3 changes to pick from. Mentor mode can be unlocked in the settings without the rank."
+ "notes": "AeroPress: «Your change» (press time, temperature, water after pressing) and «I want the next cup», same as the pour-over. Flat acidity: checks old beans, decaf and hard tap water first, then one step per round (stronger → coarser → bigger bloom); a knob that did not help twice stops. Freezer switch in the bean file pauses the roast clock. «Your change» card now looks like Setup. Archive: offsets of older beans kept after a reinstall."
 }
