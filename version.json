@@ -1,6 +1,6 @@
 {
- "build": 60,
- "date": "2026-12-04",
+ "build": 61,
+ "date": "2026-12-07",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "AeroPress: «Your change» (press time, temperature, water after pressing) and «I want the next cup», same as the pour-over. Flat acidity: checks old beans, decaf and hard tap water first, then one step per round (stronger → coarser → bigger bloom); a knob that did not help twice stops. Freezer switch in the bean file pauses the roast clock. «Your change» card now looks like Setup. Archive: offsets of older beans kept after a reinstall."
+ "notes": "«Your change» shows «mentor 94 °C» beside each value. Brew file: the rating as a grid like the recipe; «I want the next cup» is its own row in the corrections. Settings › Cup sizes: grams of coffee for 1 and 2 cups. With °F the voice says the kettle temperature in °F."
 }
