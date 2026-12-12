@@ -1,6 +1,6 @@
 {
- "build": 61,
- "date": "2026-12-07",
+ "build": 62,
+ "date": "2026-12-12",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "«Your change» shows «mentor 94 °C» beside each value. Brew file: the rating as a grid like the recipe; «I want the next cup» is its own row in the corrections. Settings › Cup sizes: grams of coffee for 1 and 2 cups. With °F the voice says the kettle temperature in °F."
+ "notes": "Hario Switch (Settings › Brewers): Switch 02 and 03, templates Kasuya, Half & half and Immersion, valve cues by voice and buzz, kettle cooling step, «Dry» ends the brew, brew file asks «Valve on time?» so learning stays clean."
 }
