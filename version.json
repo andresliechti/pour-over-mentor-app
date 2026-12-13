@@ -1,6 +1,6 @@
 {
- "build": 63,
+ "build": 64,
  "date": "2026-12-13",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Scale set-up (Equipment › Scale): prepared for Decent, Felicita, DiFluid, Eureka Precisa, Varia AKU, Timemore, Hiroia Jimmy and Skale, and it learns other scales from the number on their display. Grinders: manufacturer values, 11 more grinders, AeroPress start. New bean: process kinds as buttons, notes from the bag stay visible. Bean file: «Edit»."
+ "notes": "Statistics reworked: your progress, what really works (water, rest, temperature, drawdown, paper; compared within similar beans), your beans, grind sweet spot, your coffee per week and month, technique."
 }
