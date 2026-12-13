@@ -1,6 +1,6 @@
 {
- "build": 62,
- "date": "2026-12-12",
+ "build": 63,
+ "date": "2026-12-13",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Hario Switch (Settings › Brewers): Switch 02 and 03, templates Kasuya, Half & half and Immersion, valve cues by voice and buzz, kettle cooling step, «Dry» ends the brew, brew file asks «Valve on time?» so learning stays clean."
+ "notes": "Scale set-up (Equipment › Scale): prepared for Decent, Felicita, DiFluid, Eureka Precisa, Varia AKU, Timemore, Hiroia Jimmy and Skale, and it learns other scales from the number on their display. Grinders: manufacturer values, 11 more grinders, AeroPress start. New bean: process kinds as buttons, notes from the bag stay visible. Bean file: «Edit»."
 }
