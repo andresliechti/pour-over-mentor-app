@@ -1,6 +1,6 @@
 {
- "build": 64,
+ "build": 65,
  "date": "2026-12-13",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Statistics reworked: your progress, what really works (water, rest, temperature, drawdown, paper; compared within similar beans), your beans, grind sweet spot, your coffee per week and month, technique."
+ "notes": "Coffee guide under «?»: 12 chapters with pictures, from plant to cup, what you taste and why, with your own beans and numbers. Manual shorter with pictures. Stock in brews of your cup size. Records: guide tile."
 }
