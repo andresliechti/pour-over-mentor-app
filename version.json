@@ -1,6 +1,6 @@
 {
- "build": 65,
- "date": "2026-12-13",
+ "build": 66,
+ "date": "2026-12-17",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Coffee guide under «?»: 12 chapters with pictures, from plant to cup, what you taste and why, with your own beans and numbers. Manual shorter with pictures. Stock in brews of your cup size. Records: guide tile."
+ "notes": "Coarser but slower: calmer pouring and the grind back instead of even coarser. Four pouring levels (Lively, Even, Gentle, Calm) in «Your change»; in the assessment you set how you really poured. Guide: crop calendar with season wheel, caffeine with your day curve, variety tree redrawn. Guide for each bean: long press on the bean or the tile in the bean file. Caffeine today on the week tile."
 }
