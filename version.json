@@ -1,6 +1,6 @@
 {
- "build": 66,
- "date": "2026-12-17",
+ "build": 67,
+ "date": "2026-12-23",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Coarser but slower: calmer pouring and the grind back instead of even coarser. Four pouring levels (Lively, Even, Gentle, Calm) in «Your change»; in the assessment you set how you really poured. Guide: crop calendar with season wheel, caffeine with your day curve, variety tree redrawn. Guide for each bean: long press on the bean or the tile in the bean file. Caffeine today on the week tile."
+ "notes": "New name: Pourwise. Calmer look, Brew tab in a clearer order. Tap a recipe value or «why» to see where it comes from. Fewer settings, the rest under Advanced; ranks, sayings, profiles, printout and bean card are gone. Back gesture closes the top page, swipe between tabs and brew files. Clear messages when Bluetooth is off or not allowed. Recipe and grind logic unchanged; your brews and beans stay."
 }
