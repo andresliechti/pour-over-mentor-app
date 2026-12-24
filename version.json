@@ -1,6 +1,6 @@
 {
- "build": 67,
- "date": "2026-12-23",
+ "build": 68,
+ "date": "2026-12-24",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "New name: Pourwise. Calmer look, Brew tab in a clearer order. Tap a recipe value or «why» to see where it comes from. Fewer settings, the rest under Advanced; ranks, sayings, profiles, printout and bean card are gone. Back gesture closes the top page, swipe between tabs and brew files. Clear messages when Bluetooth is off or not allowed. Recipe and grind logic unchanged; your brews and beans stay."
+ "notes": "Brew display: the big line always says the next action (tare, pour to, swirl or tap brewer, hold with countdown, wait), larger weight. Rating: starts empty, a score and «What bothered you?» are enough, «Same as last cup» with one tap. If the scale drops out, the brew counts on; interrupted brews can go on; denied corrections stay denied. Small time misses change nothing, 9 and 10 out of 10 get no proposal. New AeroPress recipes for Nemo Pop and Stanica. V60 recipe and grind learning unchanged."
 }
