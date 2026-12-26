@@ -1,6 +1,6 @@
 {
- "build": 69,
- "date": "2026-12-25",
+ "build": 70,
+ "date": "2026-12-26",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "Next bag: buy a bean again and the second bag waits until the old one is empty. «Open next bag» moves roast date and stock together; brews, grind and corrections stay, and you can go back for a week. The photo of a bean you already have asks «New bag?». The Brew tab reminds you when the old bag runs out. Also: weighing what is left counts correctly on the same day, and the cost per month keeps the price of each bag. Recipe and grind learning unchanged."
+ "notes": "A new or changed rating now counts for the grind at once, not only after the next brew or a restart. Includes build 69: next bag (a second bag of the same bean waits until the old one is empty)."
 }
