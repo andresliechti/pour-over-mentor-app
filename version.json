@@ -1,6 +1,6 @@
 {
- "build": 70,
- "date": "2026-12-26",
+ "build": 71,
+ "date": "2026-12-30",
  "apk": "https://github.com/andresliechti/pour-over-mentor-app/raw/main/pour-over-mentor.apk",
- "notes": "A new or changed rating now counts for the grind at once, not only after the next brew or a restart. Includes build 69: next bag (a second bag of the same bean waits until the old one is empty)."
+ "notes": "Too much water: the display says «Stop» with the grams. Corrections as one line with numbers (bloom 60 → 50 g). The clock stops when you lift the brewer. New recipes: AeroPress Roa, Switch Jaafar. AeroPress and Switch correct more carefully."
 }
